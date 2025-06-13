@@ -62,3 +62,6 @@ class LinearRegression:
         plt.legend() 
         plt.show() 
         return self.parameters, self.loss
+
+linear_reg = LinearRegression()
+parameters, loss = linear_reg.train(train_input, train_output, 0.0001, 20)
