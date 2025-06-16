@@ -55,7 +55,7 @@ class LinearRegression:
             print("Iteration = {}, Loss = {}".format(frame + 1, cost)) 
             return line,
         ani = FuncAnimation(fig, update, frames=iters, interval=200, blit=True) 
-        ani.save('linear_regression_A.gif', writer='ffmpeg') 
+        ani.save('mysite/static/linear_regression_A.gif', writer='ffmpeg') 
         plt.xlabel('Input') 
         plt.ylabel('Output') 
         plt.title('Linear Regression') 
