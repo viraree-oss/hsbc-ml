@@ -25,5 +25,7 @@ num_neurons = 17
 # Use the model
 regr = baseline_model()
 regr.fit(data,y,epochs =200, verbose = 0)
-plot(data, regr.predict(data), 'bo', data,y, 'k-')
+regr.save("h5-neural-mod.h5")
 
+plt.plot(data, regr.predict(data), 'bo', data,y, 'k-')
+plt.savefig('mysite/static/h5-neural.jpg')
