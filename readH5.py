@@ -7,3 +7,17 @@ with h5py.File('h5-neural-mod.h5', 'r') as file:
  # Getting the data
     data = list(file[a_group_key])
     print(data)
+    print('----model_weights----')
+    vectors=file['model_weights']
+    print(vectors)
+    for v in vectors:
+        print(v)
+
+    weights={}
+    keys=[]
+    file.visit(keys.append) # append all keys to list
+    for key in keys:
+        if ':' in key: # contains data if ':' in key
+            print(file[key].name)
+            weights[file[key].name] = file[key]
+    print(weights)
