@@ -12,7 +12,8 @@ with open('train_qa.txt', 'rb') as f:
 with open('test_qa.txt', 'rb') as f:
     test_data = pickle.load(f)
 
-print(train_data[10])
-print (' '.join(train_data[10][0]))
-print (' '.join(train_data[10][1]))
-print (' '.join(train_data[10][2]))
+if __name__=='__main__':    
+    print(train_data[10])
+    print (' '.join(train_data[10][0]))
+    print (' '.join(train_data[10][1]))
+    print (' '.join(train_data[10][2]))
