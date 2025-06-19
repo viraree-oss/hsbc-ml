@@ -75,6 +75,6 @@ model.compile(optimizer='rmsprop', loss = 'categorical_crossentropy', metrics = 
 if __name__=='__main__':
     print('answer:',answer)
     print(model.summary())
-    history = model.fit([inputs_train,questions_train],answers_train, batch_size = 32, epochs = 1000, validation_data = ([inputs_test,questions_test],answers_test))
+    history = model.fit([inputs_train,questions_train],answers_train, batch_size = 32, epochs = 20, validation_data = ([inputs_test,questions_test],answers_test))
     filename = 'Z_chatbot_100_epochs.h5'
     model.save(filename)
