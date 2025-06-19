@@ -12,4 +12,4 @@ with open('test_qa.txt', 'rb') as f:
 print(train_data[10])
 print (' '.join(train_data[10][0]))
 print (' '.join(train_data[10][1]))
-print (' '.join(train_data[10][1]))
+print (' '.join(train_data[10][2]))
