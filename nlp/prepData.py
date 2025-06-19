@@ -1,6 +1,9 @@
 import pickle
 import numpy as np
 
+train_data=[]
+test_data=[]
+
 #retrieve training data
 with open('train_qa.txt', 'rb') as f:
     train_data = pickle.load(f)
