@@ -1,7 +1,7 @@
 from buildVocab import *
 from prepData import *
-from keras.preprocessing.sequence import pad_sequences
-from keras.preprocessing.text import Tokenizer
+from keras_preprocessing.sequence import pad_sequences
+from keras_preprocessing.text import Tokenizer
 
 #Create an instance of the tokenizer object:
 tokenizer = Tokenizer(filters = [])
