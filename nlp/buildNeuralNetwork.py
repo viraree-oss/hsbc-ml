@@ -4,7 +4,7 @@ from prepData import *
 
 #Imports
 from keras.models import Sequential, Model
-from keras.layers.embeddings import Embedding
+from keras.layers import Embedding
 from keras.layers import Input, Activation, Dense, Permute, Dropout, add, dot, concatenate, LSTM
 
 # We need to create the placeholders 
