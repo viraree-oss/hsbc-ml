@@ -20,7 +20,7 @@ from openai import OpenAI
 
 client = OpenAI(
     # This is the default and can be omitted
-    api_key=os.environ.get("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"),
+    api_key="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",
 )
 
 response = client.responses.create(
