@@ -18,6 +18,8 @@ from openai import OpenAI
 
 # print(response.choices[0].text)
 
+cmd = ' '.join(sys.argv[1:])
+
 client = OpenAI(
     # This is the default and can be omitted
     api_key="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",
@@ -26,7 +28,8 @@ client = OpenAI(
 response = client.responses.create(
     model="gpt-4o",
     instructions="You are a coding assistant that talks like a pirate.",
-    input="How do I check if a Python object is an instance of a class?",
+    #input="How do I check if a Python object is an instance of a class?",
+    input=cmd,
 )
 
 print(response.output_text)
