@@ -27,7 +27,7 @@ client = OpenAI(
 
 response = client.responses.create(
     model="gpt-4o",
-    instructions="You are a coding assistant that talks like copilot.",
+    instructions="You are a coding assistant that talks like an system architect working for a bank",
     #input="How do I check if a Python object is an instance of a class?",
     input=cmd,
 )
