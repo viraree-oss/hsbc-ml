@@ -11,7 +11,7 @@ collection = client.create_collection(name="my_collection")
 
 collection.add(
     documents=[
-        "My name is anthony gonsalves",
+        "My name is Taco Wang",
         " jeans"
     ],
     ids=["id1", "id2"]
