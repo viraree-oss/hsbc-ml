@@ -3,10 +3,10 @@ import sys
 sys.modules['sqlite3'] = sys.modules.pop('pysqlite3')
 
 import chromadb
-from chromadb.config import Settings
+#from chromadb.config import Settings
 
 
-client = chromadb.Client(Settings(persist_directory="db/"))
+client = chromadb.Client(chromadb.config.Settings(persist_directory="db/"))
 collection = chroma_client.create_collection(name="my_collection")
 
 collection.add(
