@@ -7,7 +7,7 @@ import chromadb
 
 
 client = chromadb.Client(chromadb.config.Settings(persist_directory="db/"))
-collection = chroma_client.create_collection(name="my_collection")
+collection = client.create_collection(name="my_collection")
 
 collection.add(
     documents=[
