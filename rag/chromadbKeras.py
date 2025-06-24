@@ -26,7 +26,7 @@ results = collection.query(
 
 print(results)
 
-import tensorflow as tf
+#import tensorflow as tf
 from tensorflow import keras
 import keras_nlp
 import os
