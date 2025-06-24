@@ -40,7 +40,7 @@ print(llm.backbone.summary())
 llm.backbone.save("llm.h5")
 
 # prompt = """
-# Recommended spell: {results}
+# Recommended answer: {results}
 # User input: {user_input} 
 # Answer the question from the user input."""
 
