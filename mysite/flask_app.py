@@ -7,5 +7,8 @@ app = Flask(__name__)
 
 @app.route('/')
 def hello_world():
-    return 'Hello from ml!'
+    return 'Do you want to use my AI?????'
 
+@app.route('/vip')
+def vip():
+    return "what's up!!!"
