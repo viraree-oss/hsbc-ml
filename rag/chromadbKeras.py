@@ -33,19 +33,35 @@ import os
 import string
 import warnings
 warnings.filterwarnings('ignore')
+import tensorflow as tf
+tf.config.set_visible_devices([], 'GPU')
+    # Now, TensorFlow will only use the CPU
+os.environ["CUDA_VISIBLE_DEVICES"]=""
+
+try:
+    # Disable all GPUS
+            tf.config.set_visible_devices([], 'GPU')
+            visible_devices = tf.config.get_visible_devices()
+            for device in visible_devices:
+                assert device.device_type != 'GPU'
+except:
+    # Invalid device or cannot modify virtual devices once initialized.
+           pass
+
+
 
 llm = keras_nlp.models.Phi3CausalLM.from_preset("phi3_mini_4k_instruct_en")
 print(llm.backbone.summary())
 
 llm.backbone.save("llm.h5")
 
-# prompt = """
-# Recommended answer: {results}
-# User input: {user_input} 
+prompt = ""
+#Recommended answer: {results}
+#User input: {user_input} 
 # Answer the question from the user input."""
 
-# prompt=prompt.format(user_input=user_input, result=result)
-# print ("prompt: ", prompt)
-# with tf.device('CPU: 0'): #Force on CPU for both apple silicon and low GPU mem configurations
-#         inference = llm.generate(prompt, max_length = 100)
-# print(inference)
+prompt=prompt.format(user_input=user_input, result=result)
+print ("prompt: ", prompt)
+with tf.device('CPU: 0'): #Force on CPU for both apple silicon and low GPU mem configurations
+         inference = llm.generate(prompt, max_length = 100)
+         print(inference)
