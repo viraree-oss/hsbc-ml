@@ -48,7 +48,7 @@ except:
     # Invalid device or cannot modify virtual devices once initialized.
            pass
 
-
+os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'
 
 llm = keras_nlp.models.Phi3CausalLM.from_preset("phi3_mini_4k_instruct_en")
 print(llm.backbone.summary())
